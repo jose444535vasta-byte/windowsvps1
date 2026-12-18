@@ -4,8 +4,8 @@ services:
     container_name: windows
     environment:
       VERSION: "tiny10"
-      RAM_SIZE: "3.5G"
-      CPU_CORES: "2"
+      RAM_SIZE: "8G"
+      CPU_CORES: "4"
       DISK_SIZE: "16G"
     devices:
       - /dev/kvm
