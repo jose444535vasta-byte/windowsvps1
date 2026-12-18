@@ -1,0 +1,6 @@
+{
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "postStartCommand": "sudo docker compose -f /workspaces/windowsvps1/win10/win10.yml up -d"
+}
